@@ -1,4 +1,4 @@
-# Rivardo
+# Zemiz
 
 **AI Implementation & Automation — finance & accounting operations**
 
