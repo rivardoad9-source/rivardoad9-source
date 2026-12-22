@@ -2,7 +2,7 @@
 
 **AI Implementation & Automation — finance & accounting operations**
 
-Bekasi, Indonesia · [rivardo.ad9@gmail.com](mailto:rivardo.ad9@gmail.com) · [Portfolio](https://rivardoad9-source.github.io/rivardo-portfolio/) · Instagram [@rvo.d](https://instagram.com/rvo.d)
+Bekasi, Indonesia · [rivardo.ad9@gmail.com](mailto:rivardo.ad9@gmail.com) · [Portfolio](https://rivardo.portofolio-rivardo.workers.dev) · Instagram [@rvo.d](https://instagram.com/rvo.d)
 
 Digital Business student at Universitas Bunda Mulia with an accounting foundation from SMK. I take a manual finance or back-office process, map how it actually runs, then implement and operate the system that replaces it — requirements, build (with AI coding agents under my direction), test, handover, and the measured change afterwards. Accounting systems (Accurate, MYOB) on one side, AI automation tooling on the other.
 
@@ -25,15 +25,20 @@ Digital Business student at Universitas Bunda Mulia with an accounting foundatio
 
 <sub>Everything below was built with AI coding agents (Claude Code, Hermes Agent) under my direction: I set the requirements, test the behaviour, and operate the systems. I direct and test the build rather than writing code from scratch.</sub>
 
-| Project | What it is | Stack |
-|---|---|---|
-| **Sistem Rapel** (private) | Customer-service bot for small businesses: order capture, shipping rules, dedupe, escalating alerts, and a learning loop where failed chats become proposed rules that the owner approves before they go live. 25/25 local test scenarios passing. Demo available on request. | Python, SQLite, Telegram Bot API, WhatsApp Cloud API |
-| [FlowMetrix](https://github.com/rivardoad9-source/trading-crypto-quant) | Solana Meteora DLMM liquidity screener and automated LP engine that ran live with real capital: 8 positions opened and closed on-chain, +$26.64 realised on $288 starting capital in the engine's own ledger. Position sizing and guard logic is config-driven, not hardcoded. Stopped 22 Sep 2026, capital withdrawn. | TypeScript, Node |
-| [MacroAI (NewsAgent)](https://github.com/rivardoad9-source/NewsAgent) | Automated US macro release monitor (FOMC, CPI, NFP, GDP) that converts releases into an objective position bias and pushes change-gated alerts. | Python, Telegram Bot API |
-| [Dompet](https://github.com/rivardoad9-source/dompet-dashboard) | Mobile-first personal finance dashboard (PWA): transactions, budgets, savings targets. | Next.js, TypeScript |
-| [Re-Bites](https://github.com/rivardoad9-source/Rebites) | Landing page plus realtime POS and sales dashboard for a food brand, with Google Sheets as the data layer. | Next.js, TypeScript, Google Sheets |
-| [Indonesia industry report 2026–2031](https://github.com/rivardoad9-source/indonesia-industry-report-2026-2031) | Self-directed research report on Indonesian industry outlook, published as HTML and PDF. | Research, HTML |
-| [rivardo-portfolio](https://github.com/rivardoad9-source/rivardo-portfolio) | Personal portfolio site, live on GitHub Pages. | HTML/CSS, GitHub Pages |
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **Sistem Rapel** | Customer-service bot for small businesses: order capture, shipping rules, dedupe, escalating alerts, and a learning loop where failed chats become proposed rules that the owner approves before they go live. 25/25 local test scenarios passing. | Python, SQLite, Telegram Bot API, WhatsApp Cloud API | Demo on request |
+| **ZWallet** | Mobile-first personal finance dashboard (PWA): transactions, budgets, savings targets and a safe-to-spend figure. Data stays on the user's device. | Next.js, Tailwind CSS, Vitest | [Live demo](https://dompet-dashboard.vercel.app/?demo) · [Code](https://github.com/rivardoad9-source/dompet-dashboard) 🔒 |
+| **FlowMetrix** | Solana Meteora DLMM liquidity screener and LP engine that ran live with real capital, stopped 22 Sep 2026. The engine's ledger shows +$26.64 realised on $288 over 8 positions, but the wallet held 13.5% less SOL at the end than was deposited (the same wallet was also used for manual positions), so it is **not** evidence of a profitable bot. | TypeScript, Node | [Code](https://github.com/rivardoad9-source/trading-crypto-quant) 🔒 |
+| **MacroAI** | Automated US macro release monitor (FOMC, CPI, PPI, NFP, GDP) that turns releases into a rule-based position bias and pushes change-gated Telegram alerts. Decision support, not investment advice. | Python, Telegram Bot API | [Code](https://github.com/rivardoad9-source/NewsAgent) |
+| **Re-Bites** | Landing page plus realtime POS and sales dashboard for a food brand: FIFO cost of goods per batch, sales and OPEX entry from a phone, two-way Google Sheets sync. | Next.js, TypeScript, Google Sheets | [Code](https://github.com/rivardoad9-source/Rebites) 🔒 |
+| **OurChapter** | Private PWA for couples: link two accounts, write their story in chapters and keep shared photo moments. | Next.js, Tailwind CSS, Supabase, Vercel | [Code](https://github.com/rivardoad9-source/ourchapter) 🔒 |
+| **Zemiz Report** | Monthly ad-performance report generator for agencies: CSV in, one-page PDF out. Version 0.2; native Meta and Google Ads export parsers are not built yet. | Python | [Code](https://github.com/rivardoad9-source/zemiz-report) 🔒 |
+| **Kopi Senja Teduh** | Test landing page for a **fictional** coffee shop, built as a link-in-bio replacement with menu search and filters. | HTML, JavaScript | [Live site](https://testing-website-kopi.vercel.app) · [Code](https://github.com/rivardoad9-source/testing-website-kopi) 🔒 |
+| **Talking-Head Video Editor** | Editing system for talking-head TikTok videos with a consistent "paper and red thread" style, run by AI agents. | AI agent workflows | [Code](https://github.com/rivardoad9-source/EDITOR) 🔒 |
+| **Portfolio Website** | Personal portfolio site with project case studies. | HTML/CSS, Cloudflare Workers | [Live site](https://rivardo.portofolio-rivardo.workers.dev) |
+
+<sub>🔒 Private repository, access on request.</sub>
 
 ### What I work on
 
